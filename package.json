@@ -6,10 +6,13 @@
     "dev": "next dev -p 3009",
     "build": "next build",
     "start": "next start -p 3009",
-    "lint": "eslint"
+    "lint": "eslint",
+    "verify:openreward": "node scripts/verify-openreward.mjs",
+    "smoke:http": "node scripts/smoke-http.mjs"
   },
   "dependencies": {
     "next": "16.2.2",
+    "openai": "^6.33.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },

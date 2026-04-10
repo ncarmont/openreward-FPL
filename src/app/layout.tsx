@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./fpl-broadcast.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GeneralReasoning/FPL | OpenReward — Fantasy Premier League environment",
+  title: "FPL · Stadium live traces | OpenReward × OpenRouter",
   description:
-    "FPL is an OpenReward environment that simulates Fantasy Premier League: 38 gameweeks, squad management, chips, and dense verifiable rewards for agent training.",
+    "Fantasy Premier League OpenReward environment — pitch-themed live traces with OpenRouter and streamed tool results.",
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
     apple: [{ url: "/icon.svg", type: "image/svg+xml" }],
